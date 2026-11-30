@@ -369,6 +369,7 @@
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0020-valid-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1021-remove-outermost-parentheses) |
 ## Heap (Priority Queue)
 |  |
