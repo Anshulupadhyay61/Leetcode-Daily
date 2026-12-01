@@ -79,6 +79,7 @@
 | [0709-to-lower-case](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0771-jewels-and-stones) |
 | [0796-rotate-string](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1436-destination-city) |
@@ -95,6 +96,7 @@
 | [0067-add-binary](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0412-fizz-buzz) |
+| [0844-backspace-string-compare](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1920-build-array-from-permutation) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2043-simple-bank-system](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/2043-simple-bank-system) |
@@ -226,6 +228,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0844-backspace-string-compare](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0905-sort-array-by-parity) |
 ## Binary Search
@@ -316,6 +319,7 @@
 | [0020-valid-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0232-implement-queue-using-stacks) |
+| [0844-backspace-string-compare](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Counting Sort
