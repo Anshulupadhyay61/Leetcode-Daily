@@ -35,6 +35,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0496-next-greater-element-i](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0704-binary-search) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -322,6 +323,7 @@
 | [0155-min-stack](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0503-next-greater-element-ii) |
 | [0844-backspace-string-compare](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
@@ -368,6 +370,7 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/0503-next-greater-element-ii) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Anshulupadhyay61/Leetcode-Daily/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bubble Sort
 |  |
